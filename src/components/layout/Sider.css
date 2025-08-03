@@ -1,0 +1,20 @@
+.app-sider {
+    background-color: #001529;
+    min-height: 100vh;
+}
+
+.logo {
+    padding: 16px;
+    text-align: center;
+}
+
+.logo h1 {
+    color: #fff;
+    font-size: 16px;
+    margin: 0;
+    font-weight: 600;
+}
+
+.ant-menu-inline .ant-menu-item {
+    margin-top: 0;
+}

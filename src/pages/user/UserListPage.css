@@ -1,0 +1,134 @@
+/* UserListPage.css */
+.user-list-page {
+  padding: 20px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+.page-header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.toolbar {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+}
+
+.search-box .ant-input {
+  flex: 1;
+  max-width: 400px;
+}
+
+.filter-button {
+  margin-left: 12px;
+  border-color: #d9d9d9;
+  color: #666;
+}
+
+.refresh-button {
+  border-color: #d9d9d9;
+  color: #666;
+}
+
+.user-table {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.user-name-cell {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.user-icon {
+  margin-right: 8px;
+  color: #1890ff;
+}
+
+.link-text {
+  color: #1890ff;
+  text-decoration: underline;
+}
+
+.role-badge {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.role-admin {
+  background-color: #e6f7ff;
+  color: #1890ff;
+}
+
+.role-auditDirector {
+  background-color: #fff1f0;
+  color: #ff4d4f;
+}
+
+.role-archiveManager {
+  background-color: #f0fff4;
+  color: #52c41a;
+}
+
+.role-user {
+  background-color: #f7f7f7;
+  color: #595959;
+}
+
+.status-badge {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-active {
+  background-color: #f0fff4;
+  color: #52c41a;
+}
+
+.status-inactive {
+  background-color: #f7f7f7;
+  color: #d9d9d9;
+}
+
+.action-buttons {
+  display: flex;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+  .toolbar {
+    padding: 12px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box .ant-input {
+    max-width: none;
+    margin-bottom: 12px;
+  }
+
+  .filter-button {
+    margin-left: 0;
+    width: 100%;
+  }
+}
